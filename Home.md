@@ -14,12 +14,16 @@ If you know how to improve this wiki or can share your examples of using the plu
 * [First steps](https://github.com/rvalitov/widgetkit-folder-ex/wiki/First-steps)
 * [Quick comparison: Folder VS FolderEx](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Quick-comparison-Folder-VS-FolderEx)
 * [Filtering Patterns](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Filtering-Patterns)
+* [Multilingual support](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Multilingual-support)
 * [Examples](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Examples)
 
 ## How to contribute
-* [Improvement of the Widget](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Improvement-of-the-plugin)
+* [Improvement of the plugin](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Improvement-of-the-plugin)
+* [Translation issues](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Translation-issues)
 * [Improvement of the Wiki](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Improvement-of-the-wiki)
 
 ## Troubleshooting
+* [Translation issues](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Translation-issues)
+
 
 If you experience problems with the plugin or it doesn't work as expected, then please, create an issue and report it [here](https://github.com/rvalitov/widgetkit-folder-ex/issues). May be your problem is already there (you may look through open and closed issues).
