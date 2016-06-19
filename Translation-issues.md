@@ -11,17 +11,6 @@ If you found errors in translated text, then please post an issue [here](https:/
 1. Register at the [Transifex](https://www.transifex.com) (it's free)
 2. Access this project at Transifex [https://www.transifex.com/ramil-valitov/folderex/](https://www.transifex.com/ramil-valitov/folderex/) Then apply yourself as a translator to the desired language.
 
-If you experience any problems with adding yourself into the project, then please, contact me via e-mail ramilvalitov@gmail.com
+Please, [read the translation rules](https://github.com/rvalitov/widgetkit-language/wiki/Translation-rules) before you start.
 
-### Translation rules
-The words that are delimited by `%` character must be copied into the translated text "as is", for example, in the following string:
-
-``
-Posted in %categories%
-`` 
-
-all words must be translated except `%link%` which should be copied "as is" and placed in the correct position in the translated string. For example, the German translation of the string above will be:
-
-``
-Veröffentlicht in %categories%
-``
+If you experience any problems with adding yourself into the project, then please, [contact me](https://www.transifex.com/user/profile/Limarlav/).
