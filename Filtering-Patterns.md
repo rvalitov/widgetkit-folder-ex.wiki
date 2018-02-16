@@ -20,7 +20,7 @@ Below are some examples of the RegExp.
 
 Description | RegExp Pattern
 ----------- | -------------
-Default pattern (any PNG, JPEG and GIF images) | `/\.(jpg|jpeg|png|gif)$/i`
-PNG images only | `/\.png$/i`
-JPEG images only | `/\.(jpg|jpeg)$/i`
-Images that contain the word `fire` (case-insensitive) in their file name | `/fire[^\/\\]*\.(jpg|jpeg|png|gif)$/i`
+Default pattern (any PNG, JPEG and GIF images) | <code>/\.(jpg&#124;jpeg&#124;png&#124;gif)$/i</code>
+PNG images only | <code>/\.png$/i</code>
+JPEG images only | <code>/\.(jpg&#124;jpeg)$/i</code>
+Images that contain the word `fire` (case-insensitive) in their file name | <code>/fire[^\/\\]*\.(jpg&#124;jpeg&#124;png&#124;gif)$/i</code>
