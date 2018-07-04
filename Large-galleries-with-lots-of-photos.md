@@ -44,7 +44,7 @@ FolderEx allows to easily split the images. It has two options that help to achi
 Let's assume we have 200 images that we want to show and split them into 50 images per page. In this case we should set the following options for the galleries:
 
 Gallery # | Offset | Max images
------------- | -------------
+------------ | ------------- | -------------
 1 | 0 | 50
 2 | 50 | 50
 3 | 100 | 50
