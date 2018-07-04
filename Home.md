@@ -14,6 +14,7 @@ If you know how to improve this wiki or can share your examples of using the plu
 * [First steps](https://github.com/rvalitov/widgetkit-folder-ex/wiki/First-steps)
 * [Quick comparison: Folder VS FolderEx](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Quick-comparison-Folder-VS-FolderEx)
 * [Filtering Patterns](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Filtering-Patterns)
+* [Use Case: Large Galleries with Lots of Photos](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Large-galleries-with-lots-of-photos)
 * [Multilingual support](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Multilingual-support)
 * [Examples](https://github.com/rvalitov/widgetkit-folder-ex/wiki/Examples)
 
